@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HaulFlow | Hauling Management System</title>
+    <meta name="description" content="Advanced Hauling and Port Management Dashboard">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i data-lucide="truck"></i>
+                    <span>HaulFlow</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-group">
+                    <a href="#" class="nav-item has-sub active" data-view="hauling">
+                        <i data-lucide="truck"></i>
+                        <span>Hauling</span>
+                        <i data-lucide="chevron-down" class="chevron"></i>
+                    </a>
+                    <div class="sub-menu show">
+                        <a href="#" class="sub-nav-item active" data-view="hauling-trucks">
+                            <span>Trucks</span>
+                        </a>
+                        <a href="#" class="sub-nav-item" data-view="hauling-driver">
+                            <span>Driver</span>
+                        </a>
+                        <a href="#" class="sub-nav-item" data-view="hauling-product">
+                            <span>Product</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-group">
+                    <a href="#" class="nav-item has-sub" data-view="port">
+                        <i data-lucide="anchor"></i>
+                        <span>Port</span>
+                        <i data-lucide="chevron-down" class="chevron"></i>
+                    </a>
+                    <div class="sub-menu">
+                        <a href="#" class="sub-nav-item" data-view="port-weighbridge">
+                            <span>Weighbridge</span>
+                        </a>
+                        <a href="#" class="sub-nav-item" data-view="port-checkpoint">
+                            <span>Checkpoint</span>
+                        </a>
+                    </div>
+                </div>
+                <a href="#" class="nav-item" data-view="management">
+                    <i data-lucide="users"></i>
+                    <span>Management</span>
+                </a>
+                <a href="#" class="nav-item" data-view="settings">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">AD</div>
+                    <div class="user-info">
+                        <span class="user-name">Admin</span>
+                        <span class="user-role">Super User</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="search-container">
+                    <i data-lucide="search"></i>
+                    <input type="text" placeholder="Search data, reports...">
+                </div>
+                <div class="top-bar-actions">
+                    <button class="icon-btn"><i data-lucide="bell"></i></button>
+                    <button class="icon-btn"><i data-lucide="moon"></i></button>
+                </div>
+            </header>
+
+            <div id="view-content" class="content-area">
+                <!-- Content injected by app.js -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-content" id="modal-content">
+            <!-- Dynamic modal content -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
